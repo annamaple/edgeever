@@ -169,7 +169,6 @@ export type Resource = {
   height: number | null;
   createdAt: string;
   updatedAt: string;
-  sourceModifiedAt?: string | null;
   url: string;
 };
 

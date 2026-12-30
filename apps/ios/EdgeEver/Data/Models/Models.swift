@@ -567,7 +567,6 @@ struct Resource: Codable, Equatable, Sendable, Identifiable {
     var height: Int?
     var createdAt: String
     var updatedAt: String
-    var sourceModifiedAt: String?
     var url: String
 }
 
